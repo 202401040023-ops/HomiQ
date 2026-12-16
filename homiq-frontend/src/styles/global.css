@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--color-text);
+  background: white;
+  font-family: 'DM Sans', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.primary-button {
+  flex-shrink: 0;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  background: var(--color-primary);
+  font-weight: 700;
+  transition: background 0.2s ease;
+}
+
+.primary-button:hover {
+  background: var(--color-primary-dark);
+}
+
+.navbar {
+  display: flex;
+  height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 8%;
+  border-bottom: 1px solid var(--color-border);
+  background: white;
+}
+
+.logo {
+  flex-shrink: 0;
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.logo span {
+  color: var(--color-primary);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  color: #4d5b54;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: var(--color-primary);
+}
+
+.login-button {
+  padding: 11px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+  background: white;
+  font-weight: 600;
+}
+
+.login-button:hover {
+  border-color: var(--color-primary);
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 26px 8%;
+  border-top: 1px solid var(--color-border);
+}
+
+.footer p {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    height: 70px;
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .login-button {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 6%;
+  }
+}

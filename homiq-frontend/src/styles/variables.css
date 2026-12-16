@@ -1,0 +1,15 @@
+:root {
+  --homiq-green: #16766f;
+  --homiq-green-dark: #105b56;
+  --homiq-green-light: #e6f4f1;
+  --homiq-orange: #e9a65a;
+  --homiq-text: #142b3b;
+  --homiq-muted: #687b89;
+  --homiq-border: #e2e9ec;
+  --homiq-white: #ffffff;
+  --homiq-shadow: 0 12px 36px rgba(20, 43, 59, 0.08);
+  --homiq-canvas: #f5f8f8;
+  --homiq-navy: #142b3b;
+  --homiq-teal: #16766f;
+  --homiq-radius: 18px;
+}

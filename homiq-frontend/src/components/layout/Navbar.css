@@ -1,0 +1,465 @@
+/* Navbar */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Logo */
+.navbar-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #173d2b;
+  flex-shrink: 0;
+}
+
+.navbar-logo-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16834a;
+}
+
+.navbar-logo-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.navbar-brand {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.navbar-brand span {
+  color: #16834a;
+}
+
+/* Navigation links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navbar-links > a {
+  color: #374151;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.navbar-links > a:hover {
+  color: #16834a;
+}
+
+/* Login */
+.navbar-links > a[href="/login"] {
+  padding: 10px 16px;
+  border: 1px solid #16834a;
+  border-radius: 8px;
+  color: #16834a;
+}
+
+.navbar-links > a[href="/login"]:hover {
+  background: #edf8f0;
+}
+
+/* Register */
+.navbar-links > a[href="/register"] {
+  padding: 11px 17px;
+  border: 1px solid #16834a;
+  border-radius: 8px;
+  background: #16834a;
+  color: #ffffff;
+}
+
+.navbar-links > a[href="/register"]:hover {
+  background: #116b3b;
+  border-color: #116b3b;
+}
+
+/* Book a Service */
+.navbar-links > .navbar-book-button {
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: #173d2b;
+  color: #ffffff;
+}
+
+.navbar-links > .navbar-book-button:hover {
+  background: #24573d;
+  color: #ffffff;
+}
+
+/* Mobile menu button */
+.navbar-menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #173d2b;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* Tablet and mobile */
+@media (max-width: 900px) {
+  .navbar-container {
+    min-height: 68px;
+    padding: 0 18px;
+  }
+
+  .navbar-menu-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.08);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .navbar-links.menu-open {
+    display: flex;
+  }
+
+  .navbar-links > a {
+    padding: 12px 14px;
+    border-radius: 8px;
+  }
+
+  .navbar-links > a[href="/login"],
+  .navbar-links > a[href="/register"] {
+    text-align: center;
+  }
+
+  .navbar-links > .navbar-book-button {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-container {
+    padding: 0 14px;
+  }
+
+  .navbar-brand {
+    font-size: 24px;
+  }
+
+  .navbar-logo-icon {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+
+/* Navbar layout */
+.navbar-container {
+  max-width: 1200px;
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+/* Navigation spacing */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 22px;
+  flex-wrap: nowrap;
+}
+
+/* Keep each navigation link separate */
+.navbar-links > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+/* Logo */
+.navbar-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+/* Responsive menu */
+@media (max-width: 1050px) {
+  .navbar-container {
+    gap: 16px;
+  }
+
+  .navbar-links {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .navbar-container {
+    position: relative;
+    min-height: 68px;
+  }
+
+  .navbar-menu-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.08);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    z-index: 1001;
+  }
+
+  .navbar-links.menu-open {
+    display: flex;
+  }
+
+  .navbar-links > a {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+  }
+}
+
+/* ===== HOMIQ NAVBAR - FINAL FIX ===== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #e2eae3;
+}
+
+.navbar .navbar-container {
+  width: min(100% - 48px, 1280px);
+  min-height: 78px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.navbar .navbar-logo {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navbar .navbar-logo-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar .navbar-logo-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.navbar .navbar-brand {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #183b2a;
+}
+
+.navbar .navbar-brand span {
+  color: #17804a;
+}
+
+.navbar .navbar-menu-toggle {
+  display: none;
+}
+
+.navbar .navbar-links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: 20px;
+  min-width: 0;
+}
+
+.navbar .navbar-links > a {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 0;
+  color: #34463b;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.navbar .navbar-links > a:hover {
+  color: #17804a;
+}
+
+.navbar .navbar-links > a[href="/login"] {
+  padding: 10px 15px;
+  border: 1px solid #17804a;
+  border-radius: 8px;
+  color: #17804a;
+}
+
+.navbar .navbar-links > a[href="/register"] {
+  padding: 11px 16px;
+  border: 1px solid #17804a;
+  border-radius: 8px;
+  background: #17804a;
+  color: #fff;
+}
+
+.navbar .navbar-links > .navbar-book-button {
+  min-height: 46px;
+  padding: 0 18px;
+  display: inline-flex;
+  gap: 10px;
+  border-radius: 10px;
+  background: #176b3a;
+  color: #fff;
+  box-shadow: 0 5px 12px rgba(23, 107, 58, 0.12);
+}
+
+.navbar .navbar-links > .navbar-book-button:hover {
+  background: #11653a;
+  color: #fff;
+}
+
+/* Tablet and mobile */
+@media (max-width: 1000px) {
+  .navbar .navbar-container {
+    width: calc(100% - 32px);
+    gap: 14px;
+  }
+
+  .navbar .navbar-links {
+    gap: 12px;
+  }
+
+  .navbar .navbar-links > a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 760px) {
+  .navbar .navbar-container {
+    position: relative;
+    min-height: 70px;
+  }
+
+  .navbar .navbar-menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 1px solid #e2eae3;
+    border-radius: 10px;
+    background: #fff;
+    color: #183b2a;
+    font-size: 24px;
+    cursor: pointer;
+  }
+
+  .navbar .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -16px;
+    right: -16px;
+    padding: 16px;
+    background: #fff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .navbar .navbar-links.menu-open {
+    display: flex;
+  }
+
+  .navbar .navbar-links > a {
+    width: 100%;
+    justify-content: flex-start;
+    padding: 12px 14px;
+    box-sizing: border-box;
+    font-size: 15px;
+  }
+
+  .navbar .navbar-links > a[href="/login"],
+  .navbar .navbar-links > a[href="/register"] {
+    justify-content: center;
+  }
+
+  .navbar .navbar-links > .navbar-book-button {
+    justify-content: center;
+  }
+}
